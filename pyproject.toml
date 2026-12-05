@@ -1,0 +1,20 @@
+[project]
+name = "docker-reproducibility-project"
+version = "1.0.0"
+description = "A reproducible multi-container Python data-processing pipeline."
+authors = [
+    { name = "Samiksha Pawar" }
+]
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "psycopg[binary]==3.2.6",
+    "redis==5.2.1"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core==2.1.2"]
+build-backend = "poetry.core.masonry.api"
